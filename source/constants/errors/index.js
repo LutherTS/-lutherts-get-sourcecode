@@ -33,16 +33,16 @@ export const GETSOURCECODEFROMCODE_ERROR_B = "GETSOURCECODEFROMCODE_ERROR_B";
 /** @public */
 export const getSourceCodeFromCodeErrorA = Object.freeze({
   message: `ERROR. \`${"getSourceCodeFromCode"}\` error.`, // getSourceCodeFromCode.name
-  status: GETSOURCECODEFROMCODE_ERROR_A, // getSourceCodeFromCode.name.toUpperCase()
+  status: GETSOURCECODEFROMCODE_ERROR_A,
   ...typeError,
 });
 
-export const GETSOURCECODEFROMPATH_ERROR_A = `${"GETSOURCECODEFROMPATH"}_ERROR_A`; // getSourceCodeFromPath.name.toUpperCase()
+export const GETSOURCECODEFROMPATH_ERROR_A = `${"GETSOURCECODEFROMPATH"}_ERROR_A`;
 export const GETSOURCECODEFROMPATH_ERROR_B = "GETSOURCECODEFROMPATH_ERROR_B";
 
 /** @public */
 export const getSourceCodeFromPathErrorA = Object.freeze({
-  message: `ERROR. \`${"getSourceCodeFromPath"}\` error.`, // getSourceCodeFromPath.name
-  status: `${"GETSOURCECODEFROMPATH"}_ERROR_A`, // getSourceCodeFromPath.name.toUpperCase()
+  message: `ERROR. \`${"getSourceCodeFromPath"}\` error.`,
+  status: GETSOURCECODEFROMPATH_ERROR_A,
   ...typeError,
 });
