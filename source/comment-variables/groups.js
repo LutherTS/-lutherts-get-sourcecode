@@ -10,6 +10,10 @@ const runtimeVariables =
 export const errorMessages = runtimeVariables.errors.messages;
 export const errorStatuses = runtimeVariables.errors.statuses;
 
+/* miscellaneous */
+
+export const miscellaneous = runtimeVariables.miscellaneous;
+
 /* names */
 
 export const variableNames = runtimeVariables.names.variables;

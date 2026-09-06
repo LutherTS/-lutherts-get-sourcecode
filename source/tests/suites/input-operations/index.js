@@ -4,17 +4,14 @@ import path from "path";
 import { describe, it } from "node:test";
 
 import {
-  absolutePathCouldntBeRead,
-  jsTsJsxTsxCouldntBeParsed,
-} from "../../../constants/errors/messages.js";
-
-import {
-  GET_SOURCECODE_FROM_CODE,
-  GET_SOURCECODE_FROM_PATH,
-  ABSOLUTE_PATH,
+  GET_SOURCECODE_FROM_CODE_NAME,
+  GET_SOURCECODE_FROM_PATH_NAME,
+  ABSOLUTE_PATH_NAME,
   JAVASCRIPT,
   TYPESCRIPT,
-} from "../../constants/index.js";
+  ABSOLUTE_PATH_COULDNT_BE_READ_MESSAGE,
+  JS_TS_JSX_TSX_COULDNT_BE_PARSED_MESSAGE,
+} from "../../../comment-variables/items.js";
 
 import {
   assertFailureWithMessage,
@@ -58,13 +55,13 @@ export const inputOperationsSuite = (
   /** @type {GetSourceCodeFromCode} */ getSourceCodeFromCode,
   /** @type {GetSourceCodeFromPath} */ getSourceCodeFromPath,
 ) => {
-  describe(`${GET_SOURCECODE_FROM_CODE} - input operations`, () => {
+  describe(`${GET_SOURCECODE_FROM_CODE_NAME} - input operations`, () => {
     it(`should error if given fatal syntax`, () => {
       const getSourceCodeFromCodeResults =
         getSourceCodeFromCode("fatal#syntax");
       assertFailureWithMessage(
         getSourceCodeFromCodeResults,
-        jsTsJsxTsxCouldntBeParsed,
+        JS_TS_JSX_TSX_COULDNT_BE_PARSED_MESSAGE,
       );
     });
 
@@ -74,14 +71,14 @@ export const inputOperationsSuite = (
     });
   });
 
-  describe(`${GET_SOURCECODE_FROM_PATH} - input operations`, () => {
-    it(`should error if \`${ABSOLUTE_PATH}\` is not found`, () => {
+  describe(`${GET_SOURCECODE_FROM_PATH_NAME} - input operations`, () => {
+    it(`should error if \`${ABSOLUTE_PATH_NAME}\` is not found`, () => {
       const getSourceCodeFromPathResults = getSourceCodeFromPath(
         "/Users/Luther/Code/find-all-imports-ts/not-comments.config.js",
       );
       assertFailureWithMessage(
         getSourceCodeFromPathResults,
-        absolutePathCouldntBeRead,
+        ABSOLUTE_PATH_COULDNT_BE_READ_MESSAGE,
       );
     });
 
@@ -90,7 +87,7 @@ export const inputOperationsSuite = (
         const getSourceCodeFromPathResults = getSourceCodeFromPath(l.fatalPath);
         assertFailureWithMessage(
           getSourceCodeFromPathResults,
-          jsTsJsxTsxCouldntBeParsed,
+          JS_TS_JSX_TSX_COULDNT_BE_PARSED_MESSAGE,
         );
       });
 

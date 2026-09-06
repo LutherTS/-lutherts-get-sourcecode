@@ -1,6 +1,7 @@
 import {
   errorMessages,
   errorStatuses,
+  miscellaneous,
   variableNames,
   functionNames,
   argumentNames,
@@ -38,6 +39,11 @@ export const ABSOLUTE_PATH_COULDNT_BE_READ_STATUS =
 export const JS_TS_JSX_TSX_COULDNT_BE_PARSED_STATUS =
   errorStatuses.jsTsJsxTsxCouldntBeParsed.value;
 
+/* miscellaneous */
+
+export const JAVASCRIPT = miscellaneous.javascript.value;
+export const TYPESCRIPT = miscellaneous.typescript.value;
+
 /* variable names */
 
 export const TYPESCRIPT_AND_JSX_COMPATIBLE_NAME =
@@ -60,11 +66,7 @@ export const ABSOLUTE_PATH_NAME = argumentNames.absolutePath.value;
 
 /* key names */
 
-export const SUCCESS_NAME = keyNames.success.value;
-export const TYPE_NAME = keyNames.type.value;
-export const ERRORS_NAME = keyNames.errors.value;
-
-/* boolean names */
-
-export const TRUE_NAME = booleanNames.true.value;
-export const FALSE_NAME = booleanNames.false.value;
+export const PARSER_NAME = keyNames.parser.value;
+export const PARSER_OPTIONS_NAME = keyNames.parserOptions.value;
+export const P_ECMA_FEATURES_NAME = keyNames.pEcmaFeatures.value;
+export const P_E_JSX_NAME = keyNames.pEJsx.value;

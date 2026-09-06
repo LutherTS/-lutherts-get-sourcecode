@@ -8,14 +8,15 @@ import {
 
 import { Linter } from "eslint";
 
-import { errorMessages_errorStatuses } from "../../constants/errors/index.js";
 import {
-  codeSupposedToBeString,
-  absolutePathSupposedToBeString,
-  absolutePathSupposedToBeAbsolute,
-  absolutePathCouldntBeRead,
-  jsTsJsxTsxCouldntBeParsed,
-} from "../../constants/errors/messages.js";
+  CODE_SUPPOSED_TO_BE_STRING_MESSAGE,
+  JS_TS_JSX_TSX_COULDNT_BE_PARSED_MESSAGE,
+  ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_MESSAGE,
+  ABSOLUTE_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE,
+  ABSOLUTE_PATH_COULDNT_BE_READ_MESSAGE,
+} from "../../comment-variables/items.js";
+
+import { errorMessages_errorStatuses } from "../../constants/errors/index.js";
 
 import { typeScriptAndJSXCompatible as languageOptions } from "../constants/language-options.js";
 import { noInlineConfig as linterOptions } from "../constants/linter-options.js";
@@ -37,8 +38,8 @@ export const getSourceCodeFromCode = /** @template {string} T */ (
 
   if (typeof code !== "string")
     return makeSuccessFalseTypeError(
-      codeSupposedToBeString,
-      errorMessages_errorStatuses[codeSupposedToBeString],
+      CODE_SUPPOSED_TO_BE_STRING_MESSAGE,
+      errorMessages_errorStatuses[CODE_SUPPOSED_TO_BE_STRING_MESSAGE],
     );
 
   // input operations
@@ -50,8 +51,8 @@ export const getSourceCodeFromCode = /** @template {string} T */ (
 
   if (!sourceCode)
     return makeSuccessFalseTypeError(
-      jsTsJsxTsxCouldntBeParsed,
-      errorMessages_errorStatuses[jsTsJsxTsxCouldntBeParsed],
+      JS_TS_JSX_TSX_COULDNT_BE_PARSED_MESSAGE,
+      errorMessages_errorStatuses[JS_TS_JSX_TSX_COULDNT_BE_PARSED_MESSAGE],
     );
 
   return /** @type {const} */ ({
@@ -77,14 +78,16 @@ export const getSourceCodeFromPath = /** @template {string} T */ (
 
   if (typeof absolutePath !== "string")
     return makeSuccessFalseTypeError(
-      absolutePathSupposedToBeString,
-      errorMessages_errorStatuses[absolutePathSupposedToBeString],
+      ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_MESSAGE,
+      errorMessages_errorStatuses[ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_MESSAGE],
     );
 
   if (!path.isAbsolute(absolutePath))
     return makeSuccessFalseTypeError(
-      absolutePathSupposedToBeAbsolute,
-      errorMessages_errorStatuses[absolutePathSupposedToBeAbsolute],
+      ABSOLUTE_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE,
+      errorMessages_errorStatuses[
+        ABSOLUTE_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE
+      ],
     );
 
   // input operations
@@ -95,8 +98,8 @@ export const getSourceCodeFromPath = /** @template {string} T */ (
     code = fs.readFileSync(absolutePath, "utf8");
   } catch {
     return makeSuccessFalseTypeError(
-      absolutePathCouldntBeRead,
-      errorMessages_errorStatuses[absolutePathCouldntBeRead],
+      ABSOLUTE_PATH_COULDNT_BE_READ_MESSAGE,
+      errorMessages_errorStatuses[ABSOLUTE_PATH_COULDNT_BE_READ_MESSAGE],
     );
   }
 

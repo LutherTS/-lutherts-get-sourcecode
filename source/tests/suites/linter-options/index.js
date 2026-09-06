@@ -1,7 +1,7 @@
 import { describe, it } from "node:test";
 import assert from "node:assert";
 
-import { NO_INLINE_CONFIG } from "../../constants/index.js";
+import { NO_INLINE_CONFIG_NAME } from "../../../comment-variables/items.js";
 
 /**
  * @typedef {import("../../../types/index.ts").NoInlineConfig} NoInlineConfig
@@ -12,7 +12,7 @@ import { NO_INLINE_CONFIG } from "../../constants/index.js";
 export const linterOptionsSuite = (
   /** @type {NoInlineConfig} */ noInlineConfig,
 ) => {
-  describe(NO_INLINE_CONFIG, () => {
+  describe(NO_INLINE_CONFIG_NAME, () => {
     // initial tests
 
     it(`should be an object`, () => {
@@ -20,7 +20,7 @@ export const linterOptionsSuite = (
       assert.strictEqual(noInlineConfigType, "object");
     });
 
-    it(`\`${NO_INLINE_CONFIG}\` key's value should be true`, () => {
+    it(`\`${NO_INLINE_CONFIG_NAME}\` key's value should be true`, () => {
       assert.strictEqual(noInlineConfig?.noInlineConfig, true);
     });
   });

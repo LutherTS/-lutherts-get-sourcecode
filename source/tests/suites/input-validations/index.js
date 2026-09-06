@@ -1,17 +1,14 @@
 import { describe, it } from "node:test";
 
 import {
-  codeSupposedToBeString,
-  absolutePathSupposedToBeString,
-  absolutePathSupposedToBeAbsolute,
-} from "../../../constants/errors/messages.js";
-
-import {
-  GET_SOURCECODE_FROM_CODE,
-  GET_SOURCECODE_FROM_PATH,
-  CODE,
-  ABSOLUTE_PATH,
-} from "../../constants/index.js";
+  GET_SOURCECODE_FROM_CODE_NAME,
+  GET_SOURCECODE_FROM_PATH_NAME,
+  CODE_NAME,
+  ABSOLUTE_PATH_NAME,
+  CODE_SUPPOSED_TO_BE_STRING_MESSAGE,
+  ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_MESSAGE,
+  ABSOLUTE_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE,
+} from "../../../comment-variables/items.js";
 
 import { assertFailureWithMessage } from "../../utilities/index.js";
 
@@ -26,31 +23,31 @@ export const inputValidationsSuite = (
   /** @type {GetSourceCodeFromCode} */ getSourceCodeFromCode,
   /** @type {GetSourceCodeFromPath} */ getSourceCodeFromPath,
 ) => {
-  describe(`${GET_SOURCECODE_FROM_CODE} - input validations`, () => {
-    it(`should error if \`${CODE}\` is not a string`, () => {
+  describe(`${GET_SOURCECODE_FROM_CODE_NAME} - input validations`, () => {
+    it(`should error if \`${CODE_NAME}\` is not a string`, () => {
       const getSourceCodeFromCodeResults = getSourceCodeFromCode(2);
       assertFailureWithMessage(
         getSourceCodeFromCodeResults,
-        codeSupposedToBeString,
+        CODE_SUPPOSED_TO_BE_STRING_MESSAGE,
       );
     });
   });
 
-  describe(`${GET_SOURCECODE_FROM_PATH} - input validations`, () => {
-    it(`should error if \`${ABSOLUTE_PATH}\` is not a string`, () => {
+  describe(`${GET_SOURCECODE_FROM_PATH_NAME} - input validations`, () => {
+    it(`should error if \`${ABSOLUTE_PATH_NAME}\` is not a string`, () => {
       const getSourceCodeFromPathResults = getSourceCodeFromPath(2);
       assertFailureWithMessage(
         getSourceCodeFromPathResults,
-        absolutePathSupposedToBeString,
+        ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_MESSAGE,
       );
     });
 
-    it(`should error if \`${ABSOLUTE_PATH}\` is not absolute`, () => {
+    it(`should error if \`${ABSOLUTE_PATH_NAME}\` is not absolute`, () => {
       const getSourceCodeFromPathResults =
         getSourceCodeFromPath("does-not-exist.js");
       assertFailureWithMessage(
         getSourceCodeFromPathResults,
-        absolutePathSupposedToBeAbsolute,
+        ABSOLUTE_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE,
       );
     });
   });
