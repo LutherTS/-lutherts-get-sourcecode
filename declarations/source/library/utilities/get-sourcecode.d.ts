@@ -51,14 +51,14 @@ export declare const getSourceCodeFromPath: <T extends string>(absolutePath: T) 
     readonly errors: readonly [{
         readonly type: "error";
         readonly message: "`absolutePath` is supposed to be a string.";
-        readonly status: "ABSOLUTEPATH_NOT_STRING";
+        readonly status: "ABSOLUTE_PATH_NOT_STRING";
     }];
 } | {
     readonly success: false;
     readonly errors: readonly [{
         readonly type: "error";
         readonly message: "`absolutePath` is supposed to be absolute.";
-        readonly status: "ABSOLUTEPATH_NOT_ABSOLUTE";
+        readonly status: "ABSOLUTE_PATH_NOT_ABSOLUTE";
     }];
 } | {
     readonly success: false;

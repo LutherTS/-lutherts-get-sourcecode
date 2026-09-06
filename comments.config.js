@@ -84,6 +84,17 @@ const templateFunctions = {
       },
       afterComposed: (/** @type {string} */ string) => string,
     },
+    // #LIBRARYSTATUSES#
+    libraryStatuses: {
+      beforeComposed: (/** @type {string} */ string) => string,
+      afterComposed: (/** @type {string} */ string) => {
+        const parts = string.split("§");
+        const part0 = parts[0];
+        const part1 = parts[1];
+
+        return /** @type {const} */ (`${part0.toUpperCase()}${part1}`);
+      },
+    },
   },
 }; // can be omitted
 

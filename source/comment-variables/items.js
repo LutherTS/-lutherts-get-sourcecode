@@ -1,6 +1,7 @@
 import {
   errorMessages,
   errorStatuses,
+  errorLibraryStatuses,
   miscellaneous,
   variableNames,
   functionNames,
@@ -38,6 +39,18 @@ export const ABSOLUTE_PATH_COULDNT_BE_READ_STATUS =
 /** $COMMENT#TSDOC#SRC#COMVAR#ITEMS#JS_TS_JSX_TSX_COULDNT_BE_PARSED_STATUS */
 export const JS_TS_JSX_TSX_COULDNT_BE_PARSED_STATUS =
   errorStatuses.jsTsJsxTsxCouldntBeParsed.value;
+
+/* error library statuses */
+
+export const GETSOURCECODEFROMCODE_ERROR_A_STATUS =
+  errorLibraryStatuses.getSourceCodeFromCodeErrorA.value;
+export const GETSOURCECODEFROMCODE_ERROR_B_STATUS =
+  errorLibraryStatuses.getSourceCodeFromCodeErrorB.value;
+
+export const GETSOURCECODEFROMPATH_ERROR_A_STATUS =
+  errorLibraryStatuses.getSourceCodeFromPathErrorA.value;
+export const GETSOURCECODEFROMPATH_ERROR_B_STATUS =
+  errorLibraryStatuses.getSourceCodeFromPathErrorB.value;
 
 /* miscellaneous */
 
