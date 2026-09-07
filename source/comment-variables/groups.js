@@ -9,7 +9,7 @@ const runtimeVariables =
 
 export const errorMessages = runtimeVariables.errors.messages;
 export const errorStatuses = runtimeVariables.errors.statuses;
-export const errorLibraryStatuses = runtimeVariables.errors.libraryStatuses;
+export const errorStatusesLibrary = runtimeVariables.errors.statuses.library;
 
 /* miscellaneous */
 
