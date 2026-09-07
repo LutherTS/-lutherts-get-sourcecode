@@ -26,54 +26,6 @@ export declare const resolvedConfigData: {
                         };
                     };
                 };
-                readonly consts: {
-                    readonly errors: {
-                        readonly messages: {
-                            readonly codeSupposedToBeString: {
-                                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#MESSAGES#CODESUPPOSEDTOBESTRING";
-                                readonly value: "`code` is supposed to be a string.";
-                            };
-                            readonly absolutePathSupposedToBeString: {
-                                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#MESSAGES#ABSOLUTEPATHSUPPOSEDTOBESTRING";
-                                readonly value: "`absolutePath` is supposed to be a string.";
-                            };
-                            readonly absolutePathSupposedToBeAbsolute: {
-                                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#MESSAGES#ABSOLUTEPATHSUPPOSEDTOBEABSOLUTE";
-                                readonly value: "`absolutePath` is supposed to be absolute.";
-                            };
-                            readonly absolutePathCouldntBeRead: {
-                                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#MESSAGES#ABSOLUTEPATHCOULDNTBEREAD";
-                                readonly value: "Absolute file path could not be read.";
-                            };
-                            readonly jsTsJsxTsxCouldntBeParsed: {
-                                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#MESSAGES#JSTSJSXTSXCOULDNTBEPARSED";
-                                readonly value: "JS/TS/JSX/TSX source code could not be parsed.";
-                            };
-                        };
-                        readonly statuses: {
-                            readonly CODE_NOT_STRING: {
-                                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#STATUSES#CODE_NOT_STRING";
-                                readonly value: "\"`code` is supposed to be a string.\"";
-                            };
-                            readonly ABSOLUTE_PATH_NOT_STRING: {
-                                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#STATUSES#ABSOLUTE_PATH_NOT_STRING";
-                                readonly value: "\"`absolutePath` is supposed to be a string.\"";
-                            };
-                            readonly ABSOLUTE_PATH_NOT_ABSOLUTE: {
-                                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#STATUSES#ABSOLUTE_PATH_NOT_ABSOLUTE";
-                                readonly value: "\"`absolutePath` is supposed to be absolute.\"";
-                            };
-                            readonly ABSOLUTE_PATH_NOT_FOUND: {
-                                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#STATUSES#ABSOLUTE_PATH_NOT_FOUND";
-                                readonly value: "\"Absolute file path could not be read.\"";
-                            };
-                            readonly SOURCE_CODE_FATAL_SYNTAX: {
-                                readonly key: "EN#TSDOC#SRC#CONSTS#ERRORS#STATUSES#SOURCE_CODE_FATAL_SYNTAX";
-                                readonly value: "\"JS/TS/JSX/TSX source code could not be parsed.\"";
-                            };
-                        };
-                    };
-                };
                 readonly lib: {
                     readonly consts: {
                         readonly parser: {
@@ -113,16 +65,6 @@ export declare const resolvedConfigData: {
                                 readonly absolutePath: {
                                     readonly key: "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#ABSOLUTEPATH";
                                     readonly value: "The absolute path of the file at hand.";
-                                };
-                            };
-                            readonly atHand: {
-                                readonly code: {
-                                    readonly key: "EN#TSDOC#SRC#LIB#PARAMS#UTILS#ATHAND#CODE";
-                                    readonly value: "The code as text of the file§";
-                                };
-                                readonly absolutePath: {
-                                    readonly key: "EN#TSDOC#SRC#LIB#PARAMS#UTILS#ATHAND#ABSOLUTEPATH";
-                                    readonly value: "The absolute path of the file§";
                                 };
                             };
                         };
@@ -183,6 +125,36 @@ export declare const resolvedConfigData: {
             };
         };
         readonly composedVariablesExclusives: {
+            readonly templateFunctions: {
+                readonly atHand: {
+                    readonly code: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TEMPLATEFUNCTIONS#ATHAND#CODE";
+                        readonly value: "The code as text of the file at hand.";
+                    };
+                    readonly absolutePath: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TEMPLATEFUNCTIONS#ATHAND#ABSOLUTEPATH";
+                        readonly value: "The absolute path of the file at hand.";
+                    };
+                };
+                readonly libraryStatuses: {
+                    readonly getSourceCodeFromCodeErrorA: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TEMPLATEFUNCTIONS#LIBRARYSTATUSES#GETSOURCECODEFROMCODEERRORA";
+                        readonly value: "GETSOURCECODEFROMCODE_ERROR_A";
+                    };
+                    readonly getSourceCodeFromCodeErrorB: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TEMPLATEFUNCTIONS#LIBRARYSTATUSES#GETSOURCECODEFROMCODEERRORB";
+                        readonly value: "GETSOURCECODEFROMCODE_ERROR_B";
+                    };
+                    readonly getSourceCodeFromPathErrorA: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TEMPLATEFUNCTIONS#LIBRARYSTATUSES#GETSOURCECODEFROMPATHERRORA";
+                        readonly value: "GETSOURCECODEFROMPATH_ERROR_A";
+                    };
+                    readonly getSourceCodeFromPathErrorB: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TEMPLATEFUNCTIONS#LIBRARYSTATUSES#GETSOURCECODEFROMPATHERRORB";
+                        readonly value: "GETSOURCECODEFROMPATH_ERROR_B";
+                    };
+                };
+            };
             readonly runtimeVariables: {
                 readonly errors: {
                     readonly messages: {
@@ -228,8 +200,25 @@ export declare const resolvedConfigData: {
                             readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#JSTSJSXTSXCOULDNTBEPARSED";
                             readonly value: "SOURCE_CODE_FATAL_SYNTAX";
                         };
+                        readonly library: {
+                            readonly getSourceCodeFromCodeErrorA: {
+                                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMCODEERRORA";
+                                readonly value: "GETSOURCECODEFROMCODE_ERROR_A";
+                            };
+                            readonly getSourceCodeFromCodeErrorB: {
+                                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMCODEERRORB";
+                                readonly value: "GETSOURCECODEFROMCODE_ERROR_B";
+                            };
+                            readonly getSourceCodeFromPathErrorA: {
+                                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMPATHERRORA";
+                                readonly value: "GETSOURCECODEFROMPATH_ERROR_A";
+                            };
+                            readonly getSourceCodeFromPathErrorB: {
+                                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMPATHERRORB";
+                                readonly value: "GETSOURCECODEFROMPATH_ERROR_B";
+                            };
+                        };
                     };
-                    readonly library: {};
                 };
                 readonly miscellaneous: {
                     readonly javascript: {
@@ -252,7 +241,6 @@ export declare const resolvedConfigData: {
                             readonly value: "noInlineConfig";
                         };
                     };
-                    readonly strings: {};
                     readonly functions: {
                         readonly getSourceCodeFromCode: {
                             readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#FUNCTIONS#GETSOURCECODEFROMCODE";
@@ -291,50 +279,6 @@ export declare const resolvedConfigData: {
                             readonly value: "parserOptions.ecmaFeatures.jsx";
                         };
                     };
-                };
-            };
-            readonly variables: {
-                readonly getSourceCodeFromCode: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#GETSOURCECODEFROMCODE";
-                    readonly value: "getSourceCodeFromCode";
-                };
-                readonly getSourceCodeFromPath: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#GETSOURCECODEFROMPATH";
-                    readonly value: "getSourceCodeFromPath";
-                };
-                readonly typeScriptAndJSXCompatible: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#TYPESCRIPTANDJSXCOMPATIBLE";
-                    readonly value: "typeScriptAndJSXCompatible";
-                };
-                readonly noInlineConfig: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#NOINLINECONFIG";
-                    readonly value: "noInlineConfig";
-                };
-                readonly parser: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#PARSER";
-                    readonly value: "parser";
-                };
-                readonly parserOptions: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#PARSEROPTIONS";
-                    readonly value: "parserOptions";
-                };
-                readonly pEcmaFeatures: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#PECMAFEATURES";
-                    readonly value: "parserOptions.ecmaFeatures";
-                };
-                readonly pEJsx: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#PEJSX";
-                    readonly value: "parserOptions.ecmaFeatures.jsx";
-                };
-            };
-            readonly arguments: {
-                readonly code: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#CODE";
-                    readonly value: "code";
-                };
-                readonly absolutePath: {
-                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#ABSOLUTEPATH";
-                    readonly value: "absolutePath";
                 };
             };
             readonly eslintSourceCode: {
@@ -398,54 +342,31 @@ export declare const resolvedConfigData: {
     readonly fr: {
         readonly tsDoc: {
             readonly src: {
-                readonly consts: {
-                    readonly errors: {
-                        readonly messages: {
-                            readonly codeSupposedToBeString: {
-                                readonly key: "FR#TSDOC#SRC#CONSTS#ERRORS#MESSAGES#CODESUPPOSEDTOBESTRING";
-                                readonly value: "`code` is supposed to be a string. / (En anglais uniquement.)";
-                            };
-                            readonly absolutePathSupposedToBeString: {
-                                readonly key: "FR#TSDOC#SRC#CONSTS#ERRORS#MESSAGES#ABSOLUTEPATHSUPPOSEDTOBESTRING";
-                                readonly value: "`absolutePath` is supposed to be a string. / (En anglais uniquement.)";
-                            };
-                            readonly absolutePathSupposedToBeAbsolute: {
-                                readonly key: "FR#TSDOC#SRC#CONSTS#ERRORS#MESSAGES#ABSOLUTEPATHSUPPOSEDTOBEABSOLUTE";
-                                readonly value: "`absolutePath` is supposed to be absolute. / (En anglais uniquement.)";
-                            };
-                            readonly absolutePathCouldntBeRead: {
-                                readonly key: "FR#TSDOC#SRC#CONSTS#ERRORS#MESSAGES#ABSOLUTEPATHCOULDNTBEREAD";
-                                readonly value: "Absolute file path could not be read. / (En anglais uniquement.)";
-                            };
-                            readonly jsTsJsxTsxCouldntBeParsed: {
-                                readonly key: "FR#TSDOC#SRC#CONSTS#ERRORS#MESSAGES#JSTSJSXTSXCOULDNTBEPARSED";
-                                readonly value: "JS/TS/JSX/TSX source code could not be parsed. / (En anglais uniquement.)";
-                            };
+                readonly comvar: {
+                    readonly items: {
+                        readonly CODE_SUPPOSED_TO_BE_STRING_STATUS: {
+                            readonly key: "FR#TSDOC#SRC#COMVAR#ITEMS#CODE_SUPPOSED_TO_BE_STRING_STATUS";
+                            readonly value: "En anglais à l'exécution : \"`code` is supposed to be a string.\"";
                         };
-                        readonly statuses: {
-                            readonly CODE_NOT_STRING: {
-                                readonly key: "FR#TSDOC#SRC#CONSTS#ERRORS#STATUSES#CODE_NOT_STRING";
-                                readonly value: "En anglais à l'exécution : \"`code` is supposed to be a string.\"";
-                            };
-                            readonly ABSOLUTEPATH_NOT_STRING: {
-                                readonly key: "FR#TSDOC#SRC#CONSTS#ERRORS#STATUSES#ABSOLUTEPATH_NOT_STRING";
-                                readonly value: "En anglais à l'exécution : \"`absolutePath` is supposed to be a string.\"";
-                            };
-                            readonly ABSOLUTEPATH_NOT_ABSOLUTE: {
-                                readonly key: "FR#TSDOC#SRC#CONSTS#ERRORS#STATUSES#ABSOLUTEPATH_NOT_ABSOLUTE";
-                                readonly value: "En anglais à l'exécution : \"`absolutePath` is supposed to be absolute.\"";
-                            };
-                            readonly ABSOLUTE_PATH_NOT_FOUND: {
-                                readonly key: "FR#TSDOC#SRC#CONSTS#ERRORS#STATUSES#ABSOLUTE_PATH_NOT_FOUND";
-                                readonly value: "En anglais à l'exécution : \"Absolute file path could not be read.\"";
-                            };
-                            readonly SOURCE_CODE_FATAL_SYNTAX: {
-                                readonly key: "FR#TSDOC#SRC#CONSTS#ERRORS#STATUSES#SOURCE_CODE_FATAL_SYNTAX";
-                                readonly value: "En anglais à l'exécution : \"JS/TS/JSX/TSX source code could not be parsed.\"";
-                            };
+                        readonly ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_STATUS: {
+                            readonly key: "FR#TSDOC#SRC#COMVAR#ITEMS#ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_STATUS";
+                            readonly value: "En anglais à l'exécution : \"`absolutePath` is supposed to be a string.\"";
+                        };
+                        readonly ABSOLUTE_PATH_SUPPOSED_TO_BE_ABSOLUTE_STATUS: {
+                            readonly key: "FR#TSDOC#SRC#COMVAR#ITEMS#ABSOLUTE_PATH_SUPPOSED_TO_BE_ABSOLUTE_STATUS";
+                            readonly value: "En anglais à l'exécution : \"`absolutePath` is supposed to be absolute.\"";
+                        };
+                        readonly ABSOLUTE_PATH_COULDNT_BE_READ_STATUS: {
+                            readonly key: "FR#TSDOC#SRC#COMVAR#ITEMS#ABSOLUTE_PATH_COULDNT_BE_READ_STATUS";
+                            readonly value: "En anglais à l'exécution : \"Absolute file path could not be read.\"";
+                        };
+                        readonly JS_TS_JSX_TSX_COULDNT_BE_PARSED_STATUS: {
+                            readonly key: "FR#TSDOC#SRC#COMVAR#ITEMS#JS_TS_JSX_TSX_COULDNT_BE_PARSED_STATUS";
+                            readonly value: "En anglais à l'exécution : \"JS/TS/JSX/TSX source code could not be parsed.\"";
                         };
                     };
                 };
+                readonly consts: {};
                 readonly lib: {
                     readonly consts: {
                         readonly parser: {
@@ -545,8 +466,6 @@ export declare const resolvedConfigData: {
             };
         };
         readonly composedVariablesExclusives: {
-            readonly variables: {};
-            readonly arguments: {};
             readonly _enAnglais: {
                 readonly key: "FR#COMPOSEDVARIABLESEXCLUSIVES#_ENANGLAIS";
                 readonly value: "En anglais à l'exécution";

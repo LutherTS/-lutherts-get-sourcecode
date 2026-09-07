@@ -41,6 +41,42 @@ export declare const errorStatuses: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#JSTSJSXTSXCOULDNTBEPARSED";
         readonly value: "SOURCE_CODE_FATAL_SYNTAX";
     };
+    readonly library: {
+        readonly getSourceCodeFromCodeErrorA: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMCODEERRORA";
+            readonly value: "GETSOURCECODEFROMCODE_ERROR_A";
+        };
+        readonly getSourceCodeFromCodeErrorB: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMCODEERRORB";
+            readonly value: "GETSOURCECODEFROMCODE_ERROR_B";
+        };
+        readonly getSourceCodeFromPathErrorA: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMPATHERRORA";
+            readonly value: "GETSOURCECODEFROMPATH_ERROR_A";
+        };
+        readonly getSourceCodeFromPathErrorB: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMPATHERRORB";
+            readonly value: "GETSOURCECODEFROMPATH_ERROR_B";
+        };
+    };
+};
+export declare const errorStatusesLibrary: {
+    readonly getSourceCodeFromCodeErrorA: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMCODEERRORA";
+        readonly value: "GETSOURCECODEFROMCODE_ERROR_A";
+    };
+    readonly getSourceCodeFromCodeErrorB: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMCODEERRORB";
+        readonly value: "GETSOURCECODEFROMCODE_ERROR_B";
+    };
+    readonly getSourceCodeFromPathErrorA: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMPATHERRORA";
+        readonly value: "GETSOURCECODEFROMPATH_ERROR_A";
+    };
+    readonly getSourceCodeFromPathErrorB: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#STATUSES#LIBRARY#GETSOURCECODEFROMPATHERRORB";
+        readonly value: "GETSOURCECODEFROMPATH_ERROR_B";
+    };
 };
 export declare const miscellaneous: {
     readonly javascript: {
@@ -62,7 +98,6 @@ export declare const variableNames: {
         readonly value: "noInlineConfig";
     };
 };
-export declare const stringNames: {};
 export declare const functionNames: {
     readonly getSourceCodeFromCode: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#FUNCTIONS#GETSOURCECODEFROMCODE";
