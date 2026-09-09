@@ -76,29 +76,58 @@ const sharedVariables = {
 
 /* templateFunctions */
 
+import { atHandTemplateFunction as atHand } from "@lutherts/error-handling";
+
 const templateFunctions = {
   [EN]: {
     // #ATHAND#
-    atHand: {
+    atHand,
+    // #PARSEROBJECTS#
+    parserObjects: {
+      beforeComposed: (/** @type {string} */ string) => {
+        const parts = string.split("§");
+        const part1 = parts[1];
+        const part2 = parts[2];
+
+        return /** @type {const} */ (
+          `\`${part1}\` object for instances of the \`ESLint\` and \`Linter\` classes ${part2}`
+        );
+      },
+      afterComposed: (/** @type {string} */ string) => string,
+    },
+    // #DEFGETSOURCECODEFROM#
+    defGetSourceCodeFrom: {
       beforeComposed: (/** @type {string} */ string) => {
         const parts = string.split("§");
         const part1 = parts[1];
 
         return /** @type {const} */ (
-          `${part1} $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#ATHAND.`
-        ); // N'est pas (aisément) applicable au français étant donné "concerné"/"concernée", auquel cas il demeure préférable de continuer à créer ces variables à la main via des variables composées.
+          `Gets the $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#ESLINTSOURCECODE from its ${part1}`
+        );
       },
       afterComposed: (/** @type {string} */ string) => string,
     },
+    defAssert: {
+      beforeComposed: (/** @type {string} */ string) => {
+        const parts = string.split("§");
+        const part1 = parts[1];
+
+        return /** @type {const} */ (
+          `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#_ASSERTS that \`$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#FUNCTIONS#GETSOURCECODEFROMCODE\` or \`$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#FUNCTIONS#GETSOURCECODEFROMPATH\` ${part1} $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#WHENITSHOULD.`
+        );
+      },
+      afterComposed: (/** @type {string} */ string) => string,
+    },
+
     // #LIBRARYSTATUSES#
     libraryStatuses: {
       beforeComposed: (/** @type {string} */ string) => string,
       afterComposed: (/** @type {string} */ string) => {
         const parts = string.split("§");
-        const part0 = parts[0];
         const part1 = parts[1];
+        const part2 = parts[2];
 
-        return /** @type {const} */ (`${part0.toUpperCase()}${part1}`);
+        return /** @type {const} */ (`${part1.toUpperCase()}${part2}`);
       },
     },
   },
