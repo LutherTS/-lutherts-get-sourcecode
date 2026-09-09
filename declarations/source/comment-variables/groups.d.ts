@@ -88,51 +88,51 @@ export declare const miscellaneous: {
         readonly value: "TypeScript";
     };
 };
-export declare const variableNames: {
+export declare const objectNames: {
     readonly typeScriptAndJSXCompatible: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#VARIABLES#TYPESCRIPTANDJSXCOMPATIBLE";
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#OBJECTS#TYPESCRIPTANDJSXCOMPATIBLE";
         readonly value: "typeScriptAndJSXCompatible";
     };
     readonly noInlineConfig: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#VARIABLES#NOINLINECONFIG";
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#OBJECTS#NOINLINECONFIG";
         readonly value: "noInlineConfig";
     };
 };
 export declare const functionNames: {
     readonly getSourceCodeFromCode: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#FUNCTIONS#GETSOURCECODEFROMCODE";
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#FUNCTIONS#GETSOURCECODEFROMCODE";
         readonly value: "getSourceCodeFromCode";
     };
     readonly getSourceCodeFromPath: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#FUNCTIONS#GETSOURCECODEFROMPATH";
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#FUNCTIONS#GETSOURCECODEFROMPATH";
         readonly value: "getSourceCodeFromPath";
     };
 };
 export declare const argumentNames: {
     readonly code: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ARGUMENTS#CODE";
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#ARGUMENTS#CODE";
         readonly value: "code";
     };
     readonly absolutePath: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ARGUMENTS#ABSOLUTEPATH";
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#ARGUMENTS#ABSOLUTEPATH";
         readonly value: "absolutePath";
     };
 };
-export declare const keyNames: {
+export declare const propertyNames: {
     readonly parser: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#KEYS#PARSER";
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#PROPERTIES#PARSER";
         readonly value: "parser";
     };
     readonly parserOptions: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#KEYS#PARSEROPTIONS";
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#PROPERTIES#PARSEROPTIONS";
         readonly value: "parserOptions";
     };
     readonly pEcmaFeatures: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#KEYS#PECMAFEATURES";
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#PROPERTIES#PECMAFEATURES";
         readonly value: "parserOptions.ecmaFeatures";
     };
     readonly pEJsx: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#KEYS#PEJSX";
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#PROPERTIES#PEJSX";
         readonly value: "parserOptions.ecmaFeatures.jsx";
     };
 };
