@@ -15,9 +15,9 @@ export const errorStatusesLibrary = runtimeVariables.errors.statuses.library;
 
 export const miscellaneous = runtimeVariables.miscellaneous;
 
-/* names */
+/* identifiers */
 
-export const variableNames = runtimeVariables.names.variables;
-export const functionNames = runtimeVariables.names.functions;
-export const argumentNames = runtimeVariables.names.arguments;
-export const keyNames = runtimeVariables.names.keys;
+export const objectNames = runtimeVariables.identifiers.objects;
+export const functionNames = runtimeVariables.identifiers.functions;
+export const argumentNames = runtimeVariables.identifiers.arguments;
+export const propertyNames = runtimeVariables.identifiers.properties;

@@ -3,10 +3,10 @@ import {
   errorStatuses,
   errorStatusesLibrary,
   miscellaneous,
-  variableNames,
+  objectNames,
   functionNames,
   argumentNames,
-  keyNames,
+  propertyNames,
 } from "./groups.js";
 
 /* error messages */
@@ -57,29 +57,27 @@ export const GETSOURCECODEFROMPATH_ERROR_B_STATUS =
 export const JAVASCRIPT = miscellaneous.javascript.value;
 export const TYPESCRIPT = miscellaneous.typescript.value;
 
-/* variable names */
+/* object identifiers */
 
-export const TYPESCRIPT_AND_JSX_COMPATIBLE_NAME =
-  variableNames.typeScriptAndJSXCompatible.value;
-export const NO_INLINE_CONFIG_NAME = variableNames.noInlineConfig.value;
+export const TYPESCRIPT_AND_JSX_COMPATIBLE_IDENTIFIER =
+  objectNames.typeScriptAndJSXCompatible.value;
+export const NO_INLINE_CONFIG_IDENTIFIER = objectNames.noInlineConfig.value;
 
-/* string names */
+/* function identifiers */
 
-/* function names */
-
-export const GET_SOURCECODE_FROM_CODE_NAME =
+export const GET_SOURCECODE_FROM_CODE_IDENTIFIER =
   functionNames.getSourceCodeFromCode.value;
-export const GET_SOURCECODE_FROM_PATH_NAME =
+export const GET_SOURCECODE_FROM_PATH_IDENTIFIER =
   functionNames.getSourceCodeFromPath.value;
 
-/* argument names */
+/* argument identifiers */
 
-export const CODE_NAME = argumentNames.code.value;
-export const ABSOLUTE_PATH_NAME = argumentNames.absolutePath.value;
+export const CODE_IDENTIFIER = argumentNames.code.value;
+export const ABSOLUTE_PATH_IDENTIFIER = argumentNames.absolutePath.value;
 
-/* key names */
+/* property identifiers */
 
-export const PARSER_NAME = keyNames.parser.value;
-export const PARSER_OPTIONS_NAME = keyNames.parserOptions.value;
-export const P_ECMA_FEATURES_NAME = keyNames.pEcmaFeatures.value;
-export const P_E_JSX_NAME = keyNames.pEJsx.value;
+export const PARSER_IDENTIFIER = propertyNames.parser.value;
+export const PARSER_OPTIONS_IDENTIFIER = propertyNames.parserOptions.value;
+export const P_ECMA_FEATURES_IDENTIFIER = propertyNames.pEcmaFeatures.value;
+export const P_E_JSX_IDENTIFIER = propertyNames.pEJsx.value;

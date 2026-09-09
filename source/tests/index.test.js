@@ -9,8 +9,8 @@ import {
 } from "../../tsdown/library/index.mjs"; // prod
 
 import {
-  GET_SOURCECODE_FROM_CODE_NAME,
-  GET_SOURCECODE_FROM_PATH_NAME,
+  GET_SOURCECODE_FROM_CODE_IDENTIFIER,
+  GET_SOURCECODE_FROM_PATH_IDENTIFIER,
 } from "../comment-variables/items.js";
 
 import { initialSuite } from "./suites/initial/index.js";
@@ -19,7 +19,7 @@ import { inputOperationsSuite } from "./suites/input-operations/index.js";
 import { languageOptionsSuite } from "./suites/language-options/index.js";
 import { linterOptionsSuite } from "./suites/linter-options/index.js";
 
-describe(`${GET_SOURCECODE_FROM_CODE_NAME} & ${GET_SOURCECODE_FROM_PATH_NAME}`, () => {
+describe(`${GET_SOURCECODE_FROM_CODE_IDENTIFIER} & ${GET_SOURCECODE_FROM_PATH_IDENTIFIER}`, () => {
   // initial tests
   initialSuite(getSourceCodeFromCode, getSourceCodeFromPath);
 

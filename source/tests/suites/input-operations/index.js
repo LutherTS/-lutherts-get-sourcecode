@@ -4,9 +4,9 @@ import path from "path";
 import { describe, it } from "node:test";
 
 import {
-  GET_SOURCECODE_FROM_CODE_NAME,
-  GET_SOURCECODE_FROM_PATH_NAME,
-  ABSOLUTE_PATH_NAME,
+  GET_SOURCECODE_FROM_CODE_IDENTIFIER,
+  GET_SOURCECODE_FROM_PATH_IDENTIFIER,
+  ABSOLUTE_PATH_IDENTIFIER,
   JAVASCRIPT,
   TYPESCRIPT,
   ABSOLUTE_PATH_COULDNT_BE_READ_MESSAGE,
@@ -55,7 +55,7 @@ export const inputOperationsSuite = (
   /** @type {GetSourceCodeFromCode} */ getSourceCodeFromCode,
   /** @type {GetSourceCodeFromPath} */ getSourceCodeFromPath,
 ) => {
-  describe(`${GET_SOURCECODE_FROM_CODE_NAME} - input operations`, () => {
+  describe(`${GET_SOURCECODE_FROM_CODE_IDENTIFIER} - input operations`, () => {
     it(`should error if given fatal syntax`, () => {
       const getSourceCodeFromCodeResults =
         getSourceCodeFromCode("fatal#syntax");
@@ -71,8 +71,8 @@ export const inputOperationsSuite = (
     });
   });
 
-  describe(`${GET_SOURCECODE_FROM_PATH_NAME} - input operations`, () => {
-    it(`should error if \`${ABSOLUTE_PATH_NAME}\` is not found`, () => {
+  describe(`${GET_SOURCECODE_FROM_PATH_IDENTIFIER} - input operations`, () => {
+    it(`should error if \`${ABSOLUTE_PATH_IDENTIFIER}\` is not found`, () => {
       const getSourceCodeFromPathResults = getSourceCodeFromPath(
         "/Users/Luther/Code/find-all-imports-ts/not-comments.config.js",
       );

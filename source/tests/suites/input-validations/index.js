@@ -1,10 +1,10 @@
 import { describe, it } from "node:test";
 
 import {
-  GET_SOURCECODE_FROM_CODE_NAME,
-  GET_SOURCECODE_FROM_PATH_NAME,
-  CODE_NAME,
-  ABSOLUTE_PATH_NAME,
+  GET_SOURCECODE_FROM_CODE_IDENTIFIER,
+  GET_SOURCECODE_FROM_PATH_IDENTIFIER,
+  CODE_IDENTIFIER,
+  ABSOLUTE_PATH_IDENTIFIER,
   CODE_SUPPOSED_TO_BE_STRING_MESSAGE,
   ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_MESSAGE,
   ABSOLUTE_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE,
@@ -23,8 +23,8 @@ export const inputValidationsSuite = (
   /** @type {GetSourceCodeFromCode} */ getSourceCodeFromCode,
   /** @type {GetSourceCodeFromPath} */ getSourceCodeFromPath,
 ) => {
-  describe(`${GET_SOURCECODE_FROM_CODE_NAME} - input validations`, () => {
-    it(`should error if \`${CODE_NAME}\` is not a string`, () => {
+  describe(`${GET_SOURCECODE_FROM_CODE_IDENTIFIER} - input validations`, () => {
+    it(`should error if \`${CODE_IDENTIFIER}\` is not a string`, () => {
       const getSourceCodeFromCodeResults = getSourceCodeFromCode(2);
       assertFailureWithMessage(
         getSourceCodeFromCodeResults,
@@ -33,8 +33,8 @@ export const inputValidationsSuite = (
     });
   });
 
-  describe(`${GET_SOURCECODE_FROM_PATH_NAME} - input validations`, () => {
-    it(`should error if \`${ABSOLUTE_PATH_NAME}\` is not a string`, () => {
+  describe(`${GET_SOURCECODE_FROM_PATH_IDENTIFIER} - input validations`, () => {
+    it(`should error if \`${ABSOLUTE_PATH_IDENTIFIER}\` is not a string`, () => {
       const getSourceCodeFromPathResults = getSourceCodeFromPath(2);
       assertFailureWithMessage(
         getSourceCodeFromPathResults,
@@ -42,7 +42,7 @@ export const inputValidationsSuite = (
       );
     });
 
-    it(`should error if \`${ABSOLUTE_PATH_NAME}\` is not absolute`, () => {
+    it(`should error if \`${ABSOLUTE_PATH_IDENTIFIER}\` is not absolute`, () => {
       const getSourceCodeFromPathResults =
         getSourceCodeFromPath("does-not-exist.js");
       assertFailureWithMessage(
