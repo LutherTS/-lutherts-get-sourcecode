@@ -5,7 +5,7 @@ import {
   getSourceCodeFromPath,
   typeScriptAndJSXCompatible,
   noInlineConfig,
-  // } from "../../source/library/index.js"; // dev
+  // } from "../../source/library/index.ts"; // dev
 } from "../../tsdown/library/index.mjs"; // prod
 
 import {
