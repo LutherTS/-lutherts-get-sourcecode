@@ -61,7 +61,6 @@ export const enData = /** @type {const} */ ({
       tests: {
         defs: {
           utils: {
-            // TEMPLATEFUNCTION HERE
             assertFailureWithMessage:
               "EN#TEMPLATEFUNCTIONS#DEFASSERT#FAILURE" /* variations: $COMMENT#TSDOC#SRC#TESTS#DEFS#UTILS#ASSERTFAILUREWITHMESSAGE / core: $COMMENT#EN#TSDOC#SRC#TESTS#DEFS#UTILS#ASSERTFAILUREWITHMESSAGE */,
             assertSuccess:

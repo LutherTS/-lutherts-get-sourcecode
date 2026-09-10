@@ -135,6 +135,36 @@ export declare const resolvedConfigData: {
                     readonly value: "The absolute path of the file at hand.";
                 };
             };
+            readonly parserObjects: {
+                readonly typeScriptAndJSXCompatible: {
+                    readonly key: "EN#TEMPLATEFUNCTIONS#PARSEROBJECTS#TYPESCRIPTANDJSXCOMPATIBLE";
+                    readonly value: "`languageOptions` object for instances of the `ESLint` and `Linter` classes enabling the linting of TypeScript and JSX (React) files.";
+                };
+                readonly noInlineConfig: {
+                    readonly key: "EN#TEMPLATEFUNCTIONS#PARSEROBJECTS#NOINLINECONFIG";
+                    readonly value: "`linterOptions` object for instances of the `ESLint` and `Linter` classes disabling ESLint inline configs when using ESLint programmatically.";
+                };
+            };
+            readonly defGetSourceCodeFrom: {
+                readonly code: {
+                    readonly key: "EN#TEMPLATEFUNCTIONS#DEFGETSOURCECODEFROM#CODE";
+                    readonly value: "Gets the ESLint-generated `SourceCode` object of a file from its code as text.";
+                };
+                readonly path: {
+                    readonly key: "EN#TEMPLATEFUNCTIONS#DEFGETSOURCECODEFROM#PATH";
+                    readonly value: "Gets the ESLint-generated `SourceCode` object of a file from its absolute path.";
+                };
+            };
+            readonly defAssert: {
+                readonly failure: {
+                    readonly key: "EN#TEMPLATEFUNCTIONS#DEFASSERT#FAILURE";
+                    readonly value: "Asserts that `getSourceCodeFromCode` or `getSourceCodeFromPath` fails when it should.";
+                };
+                readonly success: {
+                    readonly key: "EN#TEMPLATEFUNCTIONS#DEFASSERT#SUCCESS";
+                    readonly value: "Asserts that `getSourceCodeFromCode` or `getSourceCodeFromPath` succeeds when it should.";
+                };
+            };
             readonly libraryStatuses: {
                 readonly getSourceCodeFromCodeErrorA: {
                     readonly key: "EN#TEMPLATEFUNCTIONS#LIBRARYSTATUSES#GETSOURCECODEFROMCODEERRORA";
@@ -475,7 +505,6 @@ export declare const resolvedConfigData: {
                         };
                     };
                 };
-                readonly consts: {};
                 readonly lib: {
                     readonly consts: {
                         readonly parser: {
@@ -563,14 +592,46 @@ export declare const resolvedConfigData: {
                         readonly utils: {
                             readonly assertFailureWithMessage: {
                                 readonly key: "FR#TSDOC#SRC#TESTS#RETURNS#UTILS#ASSERTFAILUREWITHMESSAGE";
-                                readonly value: "Void.";
+                                readonly value: "Void. (Aucun retour.)";
                             };
                             readonly assertSuccess: {
                                 readonly key: "FR#TSDOC#SRC#TESTS#RETURNS#UTILS#ASSERTSUCCESS";
-                                readonly value: "Void.";
+                                readonly value: "Void. (Aucun retour.)";
                             };
                         };
                     };
+                };
+            };
+        };
+        readonly templateFunctions: {
+            readonly parserObjects: {
+                readonly typeScriptAndJSXCompatible: {
+                    readonly key: "FR#TEMPLATEFUNCTIONS#PARSEROBJECTS#TYPESCRIPTANDJSXCOMPATIBLE";
+                    readonly value: "Objet `languageOptions` pour instances de classes `ESLint` et `Linter` permettant l'analyse statique de fichiers TypeScript et JSX (React).";
+                };
+                readonly noInlineConfig: {
+                    readonly key: "FR#TEMPLATEFUNCTIONS#PARSEROBJECTS#NOINLINECONFIG";
+                    readonly value: "Objet `linterOptions` pour instances de classes `ESLint` et `Linter` désactivant les configurations dans le code lors d'usages programmatiques de ESLint.";
+                };
+            };
+            readonly defGetSourceCodeFrom: {
+                readonly code: {
+                    readonly key: "FR#TEMPLATEFUNCTIONS#DEFGETSOURCECODEFROM#CODE";
+                    readonly value: "Obtient l'objet `SourceCode` généré par ESLint d'un fichier à partir de son code en tant que texte.";
+                };
+                readonly path: {
+                    readonly key: "FR#TEMPLATEFUNCTIONS#DEFGETSOURCECODEFROM#PATH";
+                    readonly value: "Obtient l'objet `SourceCode` généré par ESLint d'un fichier à partir de son chemin absolu.";
+                };
+            };
+            readonly defAssert: {
+                readonly failure: {
+                    readonly key: "FR#TEMPLATEFUNCTIONS#DEFASSERT#FAILURE";
+                    readonly value: "Confirme que `getSourceCodeFromCode` ou `getSourceCodeFromPath` échoue lorsqu'il se doit.";
+                };
+                readonly success: {
+                    readonly key: "FR#TEMPLATEFUNCTIONS#DEFASSERT#SUCCESS";
+                    readonly value: "Confirme que `getSourceCodeFromCode` ou `getSourceCodeFromPath` réussit lorsqu'il se doit.";
                 };
             };
         };

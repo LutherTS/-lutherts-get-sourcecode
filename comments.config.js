@@ -55,83 +55,28 @@ const variations = Object.freeze({
 import { resolvedPublicData as getSourceCodeCommentVariablesData } from "./comments.config.public.mjs";
 
 import { commentVariablesData as errorHandlingCommentVariablesData } from "@lutherts/error-handling";
-import errorHandlingCommentVariablesDataIntl from "./comment-variables/miscellaneous/librairies/error-handling-0.2.8.intl.json" with { type: "json" };
+// import errorHandlingCommentVariablesDataIntl from "./comment-variables/miscellaneous/librairies/error-handling-0.2.8.intl.json" with { type: "json" };
 
 const libraries = {
   [getSourceCodeCommentVariablesData.libraryKey]:
     getSourceCodeCommentVariablesData.libraryVariations.FR,
 
   [errorHandlingCommentVariablesData.libraryKey]:
-    // errorHandlingCommentVariablesData.libraryVariations.EN,
-    errorHandlingCommentVariablesDataIntl.EN,
+    errorHandlingCommentVariablesData.libraryVariations.EN,
+  // errorHandlingCommentVariablesDataIntl.EN,
 }; // can be omitted
 
 /* sharedVariables */
 
 const sharedVariables = {
   [errorHandlingCommentVariablesData.libraryKey]:
-    // errorHandlingCommentVariablesData.libraryVariations,
-    errorHandlingCommentVariablesDataIntl,
+    errorHandlingCommentVariablesData.libraryVariations,
+  // errorHandlingCommentVariablesDataIntl,
 }; // can be omitted
 
 /* templateFunctions */
 
-import { atHandTemplateFunction as atHand } from "@lutherts/error-handling";
-
-const templateFunctions = {
-  [EN]: {
-    // #ATHAND#
-    atHand,
-    // #PARSEROBJECTS#
-    parserObjects: {
-      beforeComposed: (/** @type {string} */ string) => {
-        const parts = string.split("§");
-        const part1 = parts[1];
-        const part2 = parts[2];
-
-        return /** @type {const} */ (
-          `\`${part1}\` object for instances of the \`ESLint\` and \`Linter\` classes ${part2}`
-        );
-      },
-      afterComposed: (/** @type {string} */ string) => string,
-    },
-    // #DEFGETSOURCECODEFROM#
-    defGetSourceCodeFrom: {
-      beforeComposed: (/** @type {string} */ string) => {
-        const parts = string.split("§");
-        const part1 = parts[1];
-
-        return /** @type {const} */ (
-          `Gets the $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#ESLINTSOURCECODE from its ${part1}`
-        );
-      },
-      afterComposed: (/** @type {string} */ string) => string,
-    },
-    defAssert: {
-      beforeComposed: (/** @type {string} */ string) => {
-        const parts = string.split("§");
-        const part1 = parts[1];
-
-        return /** @type {const} */ (
-          `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#_ASSERTS that \`$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#FUNCTIONS#GETSOURCECODEFROMCODE\` or \`$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#FUNCTIONS#GETSOURCECODEFROMPATH\` ${part1} $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#WHENITSHOULD.`
-        );
-      },
-      afterComposed: (/** @type {string} */ string) => string,
-    },
-
-    // #LIBRARYSTATUSES#
-    libraryStatuses: {
-      beforeComposed: (/** @type {string} */ string) => string,
-      afterComposed: (/** @type {string} */ string) => {
-        const parts = string.split("§");
-        const part1 = parts[1];
-        const part2 = parts[2];
-
-        return /** @type {const} */ (`${part1.toUpperCase()}${part2}`);
-      },
-    },
-  },
-}; // can be omitted
+import { templateFunctions } from "./comment-variables/template-functions/index.js"; // can be omitted
 
 /* config */
 
