@@ -55,7 +55,7 @@ const variations = Object.freeze({
 import { resolvedPublicData as getSourceCodeCommentVariablesData } from "./comments.config.public.mjs";
 
 import { commentVariablesData as errorHandlingCommentVariablesData } from "@lutherts/error-handling";
-// import errorHandlingCommentVariablesDataIntl from "./comment-variables/miscellaneous/librairies/error-handling-0.2.8.intl.json" with { type: "json" };
+// import errorHandlingCommentVariablesDataIntl from "./comment-variables/miscellaneous/librairies/error-handling-0.2.10.intl.json" with { type: "json" };
 
 const libraries = {
   [getSourceCodeCommentVariablesData.libraryKey]:

@@ -90,9 +90,9 @@ export const frData = /** @type {const} */ ({
   templateFunctions: {
     parserObjects: {
       typeScriptAndJSXCompatible:
-        "typeScriptAndJSXCompatible§languageOptions§permettant l'analyse statique de fichiers TypeScript et JSX (React)." /* variations: $COMMENT#TEMPLATEFUNCTIONS#PARSEROBJECTS#TYPESCRIPTANDJSXCOMPATIBLE / core: $COMMENT#FR#TEMPLATEFUNCTIONS#PARSEROBJECTS#TYPESCRIPTANDJSXCOMPATIBLE */,
+        "typeScriptAndJSXCompatible§$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#LANGUAGEOPTIONS§permettant l'analyse statique de fichiers TypeScript et JSX (React)." /* variations: $COMMENT#TEMPLATEFUNCTIONS#PARSEROBJECTS#TYPESCRIPTANDJSXCOMPATIBLE / core: $COMMENT#FR#TEMPLATEFUNCTIONS#PARSEROBJECTS#TYPESCRIPTANDJSXCOMPATIBLE */,
       noInlineConfig:
-        "noInlineConfig§linterOptions§désactivant les configurations dans le code lors d'usages programmatiques de ESLint." /* variations: $COMMENT#TEMPLATEFUNCTIONS#PARSEROBJECTS#NOINLINECONFIG / core: $COMMENT#FR#TEMPLATEFUNCTIONS#PARSEROBJECTS#NOINLINECONFIG */,
+        "noInlineConfig§$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#LINTEROPTIONS§désactivant les configurations dans le code lors d'usages programmatiques de ESLint." /* variations: $COMMENT#TEMPLATEFUNCTIONS#PARSEROBJECTS#NOINLINECONFIG / core: $COMMENT#FR#TEMPLATEFUNCTIONS#PARSEROBJECTS#NOINLINECONFIG */,
     },
     defGetSourceCodeFrom: {
       code: "code§son code en tant que texte." /* variations: $COMMENT#TEMPLATEFUNCTIONS#DEFGETSOURCECODEFROM#CODE / core: $COMMENT#FR#TEMPLATEFUNCTIONS#DEFGETSOURCECODEFROM#CODE */,

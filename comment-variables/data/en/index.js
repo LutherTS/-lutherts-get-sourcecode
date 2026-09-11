@@ -95,9 +95,9 @@ export const enData = /** @type {const} */ ({
     },
     parserObjects: {
       typeScriptAndJSXCompatible:
-        "typeScriptAndJSXCompatible§languageOptions§enabling the linting of TypeScript and JSX (React) files." /* variations: $COMMENT#TEMPLATEFUNCTIONS#PARSEROBJECTS#TYPESCRIPTANDJSXCOMPATIBLE / core: $COMMENT#EN#TEMPLATEFUNCTIONS#PARSEROBJECTS#TYPESCRIPTANDJSXCOMPATIBLE */,
+        "typeScriptAndJSXCompatible§$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#LANGUAGEOPTIONS§enabling the linting of TypeScript and JSX (React) files." /* variations: $COMMENT#TEMPLATEFUNCTIONS#PARSEROBJECTS#TYPESCRIPTANDJSXCOMPATIBLE / core: $COMMENT#EN#TEMPLATEFUNCTIONS#PARSEROBJECTS#TYPESCRIPTANDJSXCOMPATIBLE */,
       noInlineConfig:
-        "noInlineConfig§linterOptions§disabling ESLint inline configs when using ESLint programmatically." /* variations: $COMMENT#TEMPLATEFUNCTIONS#PARSEROBJECTS#NOINLINECONFIG / core: $COMMENT#EN#TEMPLATEFUNCTIONS#PARSEROBJECTS#NOINLINECONFIG */,
+        "noInlineConfig§$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#LINTEROPTIONS§disabling ESLint inline configs when using ESLint programmatically." /* variations: $COMMENT#TEMPLATEFUNCTIONS#PARSEROBJECTS#NOINLINECONFIG / core: $COMMENT#EN#TEMPLATEFUNCTIONS#PARSEROBJECTS#NOINLINECONFIG */,
     },
     defGetSourceCodeFrom: {
       code: "code§code as text." /* variations: $COMMENT#TEMPLATEFUNCTIONS#DEFGETSOURCECODEFROM#CODE / core: $COMMENT#EN#TEMPLATEFUNCTIONS#DEFGETSOURCECODEFROM#CODE */,
@@ -198,6 +198,12 @@ export const enData = /** @type {const} */ ({
         },
       },
     },
+
+    // tsDoc.src.lib.consts.parser
+    languageOptions:
+      "languageOptions" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#LANGUAGEOPTIONS / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#LANGUAGEOPTIONS */,
+    linterOptions:
+      "linterOptions" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#LINTEROPTIONS / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#LINTEROPTIONS */,
 
     // tsDoc.src.lib.defs.utils
     eslintSourceCode:
