@@ -1,6 +1,6 @@
 {
   "name": "@lutherts/get-sourcecode",
-  "version": "0.1.31",
+  "version": "0.1.32",
   "description": "Retrieves the ESLint-generated SourceCode object of a JS/TS/JSX/TSX file.",
   "keywords": [
     "ast",
