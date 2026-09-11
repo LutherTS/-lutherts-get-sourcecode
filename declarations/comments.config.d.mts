@@ -313,6 +313,14 @@ export declare const resolvedConfigData: {
                     };
                 };
             };
+            readonly languageOptions: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#LANGUAGEOPTIONS";
+                readonly value: "languageOptions";
+            };
+            readonly linterOptions: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#LINTEROPTIONS";
+                readonly value: "linterOptions";
+            };
             readonly eslintSourceCode: {
                 readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ESLINTSOURCECODE";
                 readonly value: "ESLint-generated `SourceCode` object of a file";
