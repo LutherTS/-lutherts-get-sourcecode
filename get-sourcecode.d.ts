@@ -111,11 +111,11 @@ export declare const getSourceCodeFromCode: <T extends string>(code: T) => {
 };
 
 /** @public $COMMENT#_LUTHERTS_GET_SOURCECODE#PUBLIC#GETSOURCECODEFROMCODEERRORA */
-export declare const getSourceCodeFromCodeErrorA: Readonly<{
-    type: "error";
-    message: "ERROR. `getSourceCodeFromCode` error.";
-    status: "GETSOURCECODEFROMCODE_ERROR_A";
-}>;
+export declare const getSourceCodeFromCodeErrorA: {
+    readonly type: "error";
+    readonly message: "ERROR. `getSourceCodeFromCode` error.";
+    readonly status: "GETSOURCECODEFROMCODE_ERROR_A";
+};
 
 /**
  * $COMMENT#_LUTHERTS_GET_SOURCECODE#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#GETSOURCECODEFROMPATH
@@ -166,11 +166,11 @@ export declare const getSourceCodeFromPath: <T extends string>(absolutePath: T) 
 };
 
 /** @public $COMMENT#_LUTHERTS_GET_SOURCECODE#PUBLIC#GETSOURCECODEFROMPATHERRORA */
-export declare const getSourceCodeFromPathErrorA: Readonly<{
-    type: "error";
-    message: "ERROR. `getSourceCodeFromPath` error.";
-    status: "GETSOURCECODEFROMPATH_ERROR_A";
-}>;
+export declare const getSourceCodeFromPathErrorA: {
+    readonly type: "error";
+    readonly message: "ERROR. `getSourceCodeFromPath` error.";
+    readonly status: "GETSOURCECODEFROMPATH_ERROR_A";
+};
 
 /** @public $COMMENT#_LUTHERTS_GET_SOURCECODE#PUBLIC#MAKEGETSOURCECODEFROMCODEERRORB */
 export declare const makeGetSourceCodeFromCodeErrorB: (code: string) => {

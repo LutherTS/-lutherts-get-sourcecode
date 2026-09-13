@@ -19,7 +19,7 @@ import {
 
 /* error messages to error statuses */
 
-export const errorMessages_errorStatuses = Object.freeze({
+export const errorMessages_errorStatuses = /** @type {const} */ ({
   [CODE_SUPPOSED_TO_BE_STRING_MESSAGE]: CODE_SUPPOSED_TO_BE_STRING_STATUS,
   [ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_MESSAGE]:
     ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_STATUS,
@@ -33,14 +33,14 @@ export const errorMessages_errorStatuses = Object.freeze({
 /* library errors */
 
 /** @public */
-export const getSourceCodeFromCodeErrorA = Object.freeze({
+export const getSourceCodeFromCodeErrorA = /** @type {const} */ ({
   message: `ERROR. \`${GET_SOURCECODE_FROM_CODE_IDENTIFIER}\` error.`,
   status: GETSOURCECODEFROMCODE_ERROR_A_STATUS,
   ...typeError,
 });
 
 /** @public */
-export const getSourceCodeFromPathErrorA = Object.freeze({
+export const getSourceCodeFromPathErrorA = /** @type {const} */ ({
   message: `ERROR. \`${GET_SOURCECODE_FROM_PATH_IDENTIFIER}\` error.`,
   status: GETSOURCECODEFROMPATH_ERROR_A_STATUS,
   ...typeError,
