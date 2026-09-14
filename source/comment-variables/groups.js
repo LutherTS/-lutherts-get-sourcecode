@@ -17,7 +17,7 @@ export const miscellaneous = runtimeVariables.miscellaneous;
 
 /* identifiers */
 
-export const objectNames = runtimeVariables.identifiers.objects;
-export const functionNames = runtimeVariables.identifiers.functions;
-export const argumentNames = runtimeVariables.identifiers.arguments;
-export const propertyNames = runtimeVariables.identifiers.properties;
+export const objectIdentifiers = runtimeVariables.identifiers.objects;
+export const functionIdentifiers = runtimeVariables.identifiers.functions;
+export const argumentIdentifiers = runtimeVariables.identifiers.arguments;
+export const propertyIdentifiers = runtimeVariables.identifiers.properties;

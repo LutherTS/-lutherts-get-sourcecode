@@ -3,10 +3,10 @@ import {
   errorStatuses,
   errorStatusesLibrary,
   miscellaneous,
-  objectNames,
-  functionNames,
-  argumentNames,
-  propertyNames,
+  objectIdentifiers,
+  functionIdentifiers,
+  argumentIdentifiers,
+  propertyIdentifiers,
 } from "./groups.js";
 
 /* error messages */
@@ -60,24 +60,27 @@ export const TYPESCRIPT = miscellaneous.typescript.value;
 /* object identifiers */
 
 export const TYPESCRIPT_AND_JSX_COMPATIBLE_IDENTIFIER =
-  objectNames.typeScriptAndJSXCompatible.value;
-export const NO_INLINE_CONFIG_IDENTIFIER = objectNames.noInlineConfig.value;
+  objectIdentifiers.typeScriptAndJSXCompatible.value;
+export const NO_INLINE_CONFIG_IDENTIFIER =
+  objectIdentifiers.noInlineConfig.value;
 
 /* function identifiers */
 
 export const GET_SOURCECODE_FROM_CODE_IDENTIFIER =
-  functionNames.getSourceCodeFromCode.value;
+  functionIdentifiers.getSourceCodeFromCode.value;
 export const GET_SOURCECODE_FROM_PATH_IDENTIFIER =
-  functionNames.getSourceCodeFromPath.value;
+  functionIdentifiers.getSourceCodeFromPath.value;
 
 /* argument identifiers */
 
-export const CODE_IDENTIFIER = argumentNames.code.value;
-export const ABSOLUTE_PATH_IDENTIFIER = argumentNames.absolutePath.value;
+export const CODE_IDENTIFIER = argumentIdentifiers.code.value;
+export const ABSOLUTE_PATH_IDENTIFIER = argumentIdentifiers.absolutePath.value;
 
 /* property identifiers */
 
-export const PARSER_IDENTIFIER = propertyNames.parser.value;
-export const PARSER_OPTIONS_IDENTIFIER = propertyNames.parserOptions.value;
-export const P_ECMA_FEATURES_IDENTIFIER = propertyNames.pEcmaFeatures.value;
-export const P_E_JSX_IDENTIFIER = propertyNames.pEJsx.value;
+export const PARSER_IDENTIFIER = propertyIdentifiers.parser.value;
+export const PARSER_OPTIONS_IDENTIFIER =
+  propertyIdentifiers.parserOptions.value;
+export const P_ECMA_FEATURES_IDENTIFIER =
+  propertyIdentifiers.pEcmaFeatures.value;
+export const P_E_JSX_IDENTIFIER = propertyIdentifiers.pEJsx.value;
