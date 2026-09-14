@@ -5,6 +5,7 @@ export const frData = /** @type {const} */ ({
     src: {
       comvar: {
         items: {
+          // errors.statuses
           CODE_SUPPOSED_TO_BE_STRING_STATUS:
             "$COMMENT#FR#COMPOSEDVARIABLESEXCLUSIVES#_ENANGLAIS : $COMMENT#EN#TSDOC#SRC#COMVAR#ITEMS#CODE_SUPPOSED_TO_BE_STRING_STATUS" /* variations: $COMMENT#TSDOC#SRC#COMVAR#ITEMS#CODE_SUPPOSED_TO_BE_STRING_STATUS / core: $COMMENT#FR#TSDOC#SRC#COMVAR#ITEMS#CODE_SUPPOSED_TO_BE_STRING_STATUS */,
           ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_STATUS:
@@ -139,6 +140,13 @@ export const frData = /** @type {const} */ ({
     words: {},
     phrases: {},
 
+    wordsAndPhrases: {
+      public: {
+        words: {},
+        phrases: {},
+      },
+    },
+
     public: {
       errors: {
         statuses: {
@@ -193,6 +201,10 @@ export const frData = /** @type {const} */ ({
             "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#PEJSX" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#PEJSX / core: $COMMENT#FR#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#PEJSX */,
         },
       },
+    },
+
+    notRuntimeVariables: {
+      public: {},
     },
   },
 });
