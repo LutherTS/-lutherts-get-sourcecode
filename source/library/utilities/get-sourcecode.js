@@ -9,6 +9,7 @@ import {
 import { Linter } from "eslint";
 
 import {
+  // error messages
   CODE_SUPPOSED_TO_BE_STRING_MESSAGE,
   JS_TS_JSX_TSX_COULDNT_BE_PARSED_MESSAGE,
   ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_MESSAGE,

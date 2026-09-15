@@ -1,7 +1,10 @@
 import { describe, it } from "node:test";
 import assert from "node:assert";
 
-import { NO_INLINE_CONFIG_IDENTIFIER } from "../../../comment-variables/items.js";
+import {
+  // object identifiers
+  NO_INLINE_CONFIG_IDENTIFIER,
+} from "../../../comment-variables/items.js";
 
 /**
  * @typedef {import("../../../types/index.ts").NoInlineConfig} NoInlineConfig

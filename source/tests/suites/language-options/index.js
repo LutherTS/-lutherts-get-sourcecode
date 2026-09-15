@@ -2,7 +2,9 @@ import { describe, it } from "node:test";
 import assert from "node:assert";
 
 import {
+  // object identifiers
   TYPESCRIPT_AND_JSX_COMPATIBLE_IDENTIFIER,
+  // property identifiers
   PARSER_IDENTIFIER,
   PARSER_OPTIONS_IDENTIFIER,
   P_ECMA_FEATURES_IDENTIFIER,

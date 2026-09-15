@@ -2,6 +2,7 @@ import { describe, it } from "node:test";
 import assert from "node:assert";
 
 import {
+  // function identifiers
   GET_SOURCECODE_FROM_CODE_IDENTIFIER,
   GET_SOURCECODE_FROM_PATH_IDENTIFIER,
 } from "../../../comment-variables/items.js";

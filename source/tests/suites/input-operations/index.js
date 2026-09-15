@@ -4,11 +4,15 @@ import path from "path";
 import { describe, it } from "node:test";
 
 import {
+  // function identifiers
   GET_SOURCECODE_FROM_CODE_IDENTIFIER,
   GET_SOURCECODE_FROM_PATH_IDENTIFIER,
+  // argument identifiers
   ABSOLUTE_PATH_IDENTIFIER,
+  // miscellaneous
   JAVASCRIPT,
   TYPESCRIPT,
+  // error messages
   ABSOLUTE_PATH_COULDNT_BE_READ_MESSAGE,
   JS_TS_JSX_TSX_COULDNT_BE_PARSED_MESSAGE,
 } from "../../../comment-variables/items.js";

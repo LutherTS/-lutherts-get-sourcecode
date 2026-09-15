@@ -9,6 +9,7 @@ import {
 } from "../../tsdown/library/index.mjs"; // prod
 
 import {
+  // function identifiers
   GET_SOURCECODE_FROM_CODE_IDENTIFIER,
   GET_SOURCECODE_FROM_PATH_IDENTIFIER,
 } from "../comment-variables/items.js";

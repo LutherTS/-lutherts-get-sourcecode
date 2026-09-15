@@ -1,11 +1,11 @@
-import {
+import type {
   getSourceCodeFromCode,
   getSourceCodeFromPath,
   typeScriptAndJSXCompatible,
   noInlineConfig,
 } from "../library/index.js";
 
-import { errorMessages_errorStatuses } from "../constants/errors/index.js";
+import type { errorMessages_errorStatuses } from "../constants/errors/index.js";
 
 export type GetSourceCodeFromCode = typeof getSourceCodeFromCode;
 

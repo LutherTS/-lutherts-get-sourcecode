@@ -1,6 +1,7 @@
 import { makeErrorTypeError } from "@lutherts/error-handling";
 
 import {
+  // error statuses library
   GETSOURCECODEFROMCODE_ERROR_B_STATUS,
   GETSOURCECODEFROMPATH_ERROR_B_STATUS,
 } from "../../comment-variables/items.js";
