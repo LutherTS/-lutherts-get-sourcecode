@@ -88,7 +88,7 @@ export declare const miscellaneous: {
         readonly value: "TypeScript";
     };
 };
-export declare const objectNames: {
+export declare const objectIdentifiers: {
     readonly typeScriptAndJSXCompatible: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#OBJECTS#TYPESCRIPTANDJSXCOMPATIBLE";
         readonly value: "typeScriptAndJSXCompatible";
@@ -98,7 +98,7 @@ export declare const objectNames: {
         readonly value: "noInlineConfig";
     };
 };
-export declare const functionNames: {
+export declare const functionIdentifiers: {
     readonly getSourceCodeFromCode: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#FUNCTIONS#GETSOURCECODEFROMCODE";
         readonly value: "getSourceCodeFromCode";
@@ -108,7 +108,7 @@ export declare const functionNames: {
         readonly value: "getSourceCodeFromPath";
     };
 };
-export declare const argumentNames: {
+export declare const argumentIdentifiers: {
     readonly code: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#ARGUMENTS#CODE";
         readonly value: "code";
@@ -118,7 +118,7 @@ export declare const argumentNames: {
         readonly value: "absolutePath";
     };
 };
-export declare const propertyNames: {
+export declare const propertyIdentifiers: {
     readonly parser: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#IDENTIFIERS#PROPERTIES#PARSER";
         readonly value: "parser";

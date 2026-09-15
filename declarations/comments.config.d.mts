@@ -390,6 +390,12 @@ export declare const resolvedConfigData: {
                 };
             };
             readonly phrases: {};
+            readonly wordsAndPhrases: {
+                readonly public: {
+                    readonly words: {};
+                    readonly phrases: {};
+                };
+            };
             readonly public: {
                 readonly errors: {
                     readonly statuses: {
@@ -483,6 +489,9 @@ export declare const resolvedConfigData: {
                         };
                     };
                 };
+            };
+            readonly notRuntimeVariables: {
+                readonly public: {};
             };
         };
     };
@@ -686,6 +695,12 @@ export declare const resolvedConfigData: {
         readonly sharedVariables: {
             readonly words: {};
             readonly phrases: {};
+            readonly wordsAndPhrases: {
+                readonly public: {
+                    readonly words: {};
+                    readonly phrases: {};
+                };
+            };
             readonly public: {
                 readonly errors: {
                     readonly statuses: {
@@ -779,6 +794,9 @@ export declare const resolvedConfigData: {
                         };
                     };
                 };
+            };
+            readonly notRuntimeVariables: {
+                readonly public: {};
             };
         };
     };
