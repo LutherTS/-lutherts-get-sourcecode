@@ -2,7 +2,7 @@ export const runtimeVariables = /** @type {const} */ ([
   // errorMessages
   [
     // Comment Variables key
-    "EN#SHAREDVARIABLES#PUBLIC#ERRORS#MESSAGES#ERRORNOTSTANDARDIZED",
+    "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#CODESUPPOSEDTOBESTRING",
     [
       // item
       "CODE_SUPPOSED_TO_BE_STRING_MESSAGE",
@@ -12,140 +12,155 @@ export const runtimeVariables = /** @type {const} */ ([
     // ...
   ],
   [
-    "EN#SHAREDVARIABLES#PUBLIC#ERRORS#STATUSES#ERRORNOTSTANDARDIZED",
+    "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#ABSOLUTEPATHSUPPOSEDTOBESTRING",
     [
       "ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_MESSAGE",
       "source/comment-variables/items.js",
     ],
   ],
+  [
+    "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#ABSOLUTEPATHSUPPOSEDTOBEABSOLUTE",
+    [
+      "ABSOLUTE_PATH_SUPPOSED_TO_BE_ABSOLUTE_MESSAGE",
+      "source/comment-variables/items.js",
+    ],
+  ],
+  [
+    "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#ABSOLUTEPATHCOULDNTBEREAD",
+    [
+      "ABSOLUTE_PATH_COULDNT_BE_READ_MESSAGE",
+      "source/comment-variables/items.js",
+    ],
+  ],
+  [
+    "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#MESSAGES#JSTSJSXTSXCOULDNTBEPARSED",
+    [
+      "JS_TS_JSX_TSX_COULDNT_BE_PARSED_MESSAGE",
+      "source/comment-variables/items.js",
+    ],
+  ],
   // errorStatuses
   [
-    "EN#SHAREDVARIABLES#PUBLIC#ERRORS#STATUSES#ERRORNOTSTANDARDIZED",
-    ["ERROR_NOT_STANDARDIZED_STATUS", "source/comment-variables/items.js"],
+    "EN#SHAREDVARIABLES#PUBLIC#ERRORS#STATUSES#CODESUPPOSEDTOBESTRING",
+    ["CODE_SUPPOSED_TO_BE_STRING_STATUS", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#ERRORS#STATUSES#ABSOLUTEPATHSUPPOSEDTOBESTRING",
+    [
+      "ABSOLUTE_PATH_SUPPOSED_TO_BE_STRING_STATUS",
+      "source/comment-variables/items.js",
+    ],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#ERRORS#STATUSES#ABSOLUTEPATHSUPPOSEDTOBEABSOLUTE",
+    [
+      "ABSOLUTE_PATH_SUPPOSED_TO_BE_ABSOLUTE_STATUS",
+      "source/comment-variables/items.js",
+    ],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#ERRORS#STATUSES#ABSOLUTEPATHCOULDNTBEREAD",
+    [
+      "ABSOLUTE_PATH_COULDNT_BE_READ_STATUS",
+      "source/comment-variables/items.js",
+    ],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#ERRORS#STATUSES#JSTSJSXTSXCOULDNTBEPARSED",
+    [
+      "JS_TS_JSX_TSX_COULDNT_BE_PARSED_STATUS",
+      "source/comment-variables/items.js",
+    ],
   ],
   // errorStatusesLibrary
   [
-    "EN#SHAREDVARIABLES#PUBLIC#DEFAULTS#NUMBEROFERRORS",
-    ["DEFAULT_NUMBER_OF_ERRORS", "source/comment-variables/items.js"],
+    "EN#TEMPLATEFUNCTIONS#LIBRARYSTATUSES#GETSOURCECODEFROMCODEERRORA",
+    [
+      "GETSOURCECODEFROMCODE_ERROR_A_STATUS",
+      "source/comment-variables/items.js",
+    ],
+  ],
+  [
+    "EN#TEMPLATEFUNCTIONS#LIBRARYSTATUSES#GETSOURCECODEFROMCODEERRORB",
+    [
+      "GETSOURCECODEFROMCODE_ERROR_B_STATUS",
+      "source/comment-variables/items.js",
+    ],
+  ],
+  [
+    "EN#TEMPLATEFUNCTIONS#LIBRARYSTATUSES#GETSOURCECODEFROMPATHERRORA",
+    [
+      "GETSOURCECODEFROMPATH_ERROR_A_STATUS",
+      "source/comment-variables/items.js",
+    ],
+  ],
+  [
+    "EN#TEMPLATEFUNCTIONS#LIBRARYSTATUSES#GETSOURCECODEFROMPATHERRORB",
+    [
+      "GETSOURCECODEFROMPATH_ERROR_B_STATUS",
+      "source/comment-variables/items.js",
+    ],
   ],
   // miscellaneous
   [
-    "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MISCELLANEOUS#ELLIPSIS",
-    ["ELLIPSIS", "source/comment-variables/items.js"],
+    "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MISCELLANEOUS#JAVASCRIPT",
+    ["JAVASCRIPT", "source/comment-variables/items.js"],
   ],
   [
-    "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#TRUE",
-    ["TRUE", "source/comment-variables/items.js"],
-  ],
-  [
-    "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#FALSE",
-    ["FALSE", "source/comment-variables/items.js"],
+    "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MISCELLANEOUS#TYPESCRIPT",
+    ["TYPESCRIPT", "source/comment-variables/items.js"],
   ],
   // objectIdentifiers
   [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#OBJECTS#SUCCESSFALSE",
-    ["SUCCESS_FALSE_IDENTIFIER", "source/comment-variables/items.js"],
+    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#OBJECTS#TYPESCRIPTANDJSXCOMPATIBLE",
+    [
+      "TYPESCRIPT_AND_JSX_COMPATIBLE_IDENTIFIER",
+      "source/comment-variables/items.js",
+    ],
   ],
   [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#OBJECTS#SUCCESSTRUE",
-    ["SUCCESS_TRUE_IDENTIFIER", "source/comment-variables/items.js"],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#OBJECTS#TYPEERROR",
-    ["TYPE_ERROR_IDENTIFIER", "source/comment-variables/items.js"],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#OBJECTS#TYPEWARNING",
-    ["TYPE_WARNING_IDENTIFIER", "source/comment-variables/items.js"],
+    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#OBJECTS#NOINLINECONFIG",
+    ["NO_INLINE_CONFIG_IDENTIFIER", "source/comment-variables/items.js"],
   ],
   // functionIdentifiers
   [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#MAKESUCCESSFALSETYPEERROR",
+    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#GETSOURCECODEFROMCODE",
     [
-      "MAKE_SUCCESS_FALSE_TYPE_ERROR_IDENTIFIER",
+      "GET_SOURCECODE_FROM_CODE_IDENTIFIER",
       "source/comment-variables/items.js",
     ],
   ],
   [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#MAKESUCCESSFALSETYPEWARNING",
+    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#GETSOURCECODEFROMPATH",
     [
-      "MAKE_SUCCESS_FALSE_TYPE_WARNING_IDENTIFIER",
-      "source/comment-variables/items.js",
-    ],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#MAKEERRORTYPEERROR",
-    ["MAKE_ERROR_TYPE_ERROR_IDENTIFIER", "source/comment-variables/items.js"],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#MAKEERRORTYPEWARNING",
-    ["MAKE_ERROR_TYPE_WARNING_IDENTIFIER", "source/comment-variables/items.js"],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#SHOWVSCODEERROR",
-    ["SHOW_VS_CODE_ERROR_IDENTIFIER", "source/comment-variables/items.js"],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#TREATVSCODEERRORS",
-    ["TREAT_VS_CODE_ERRORS_IDENTIFIER", "source/comment-variables/items.js"],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#LOGCLIERROR",
-    ["LOG_CLI_ERROR_IDENTIFIER", "source/comment-variables/items.js"],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#ESCAPEREGEX",
-    ["ESCAPE_REGEX_IDENTIFIER", "source/comment-variables/items.js"],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#TRIMSTRINGWITHLIMIT",
-    ["TRIM_STRING_WITH_LIMIT_IDENTIFIER", "source/comment-variables/items.js"],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#SPACEOUTESLINTMESSAGE",
-    [
-      "SPACE_OUT_ESLINT_MESSAGE_IDENTIFIER",
-      "source/comment-variables/items.js",
-    ],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#HIGHLIGHTFIRSTLINEOFCODE",
-    [
-      "HIGHLIGHT_FIRST_LINE_OF_CODE_IDENTIFIER",
-      "source/comment-variables/items.js",
-    ],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#PATHEXISTSASAFILE",
-    ["PATH_EXISTS_AS_A_FILE_IDENTIFIER", "source/comment-variables/items.js"],
-  ],
-  [
-    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#FUNCTIONS#PATHEXISTSASADIRECTORY",
-    [
-      "PATH_EXISTS_AS_A_DIRECTORY_IDENTIFIER",
+      "GET_SOURCECODE_FROM_PATH_IDENTIFIER",
       "source/comment-variables/items.js",
     ],
   ],
   // argumentIdentifiers
   [
-    "EN#SHAREDVARIABLES#WORDS#MESSAGE",
-    ["MESSAGE_IDENTIFIER", "source/comment-variables/items.js"],
+    "EN#SHAREDVARIABLES#WORDS#CODE",
+    ["CODE_IDENTIFIER", "source/comment-variables/items.js"],
   ],
   [
-    "EN#SHAREDVARIABLES#WORDS#STATUS",
-    ["STATUS_IDENTIFIER", "source/comment-variables/items.js"],
+    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#ARGUMENTS#ABSOLUTEPATH",
+    ["ABSOLUTE_PATH_IDENTIFIER", "source/comment-variables/items.js"],
   ],
   // propertyIdentifiers
   [
-    "EN#SHAREDVARIABLES#WORDS#SUCCESS",
-    ["SUCCESS_IDENTIFIER", "source/comment-variables/items.js"],
+    "EN#SHAREDVARIABLES#WORDS#PARSER",
+    ["PARSER_IDENTIFIER", "source/comment-variables/items.js"],
   ],
   [
-    "EN#SHAREDVARIABLES#WORDS#TYPE",
-    ["TYPE_IDENTIFIER", "source/comment-variables/items.js"],
+    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#PARSEROPTIONS",
+    ["PARSER_OPTIONS_IDENTIFIER", "source/comment-variables/items.js"],
   ],
   [
-    "EN#SHAREDVARIABLES#WORDS#ERRORS",
-    ["ERRORS_IDENTIFIER", "source/comment-variables/items.js"],
+    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#PECMAFEATURES",
+    ["P_ECMA_FEATURES_IDENTIFIER", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#PROPERTIES#PEJSX",
+    ["P_E_JSX_IDENTIFIER", "source/comment-variables/items.js"],
   ],
 ]);
