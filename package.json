@@ -33,7 +33,7 @@
     "latest": "npm i @lutherts/error-handling@latest"
   },
   "dependencies": {
-    "@lutherts/error-handling": "^0.2.16",
+    "@lutherts/error-handling": "^0.2.19",
     "eslint": "^10.3.0",
     "typescript-eslint": "^8.59.1"
   },
@@ -41,7 +41,7 @@
     "@types/node": "^25.6.0",
     "@typescript/native": "npm:typescript@^7.0.2",
     "eslint-plugin-tsdoc": "^0.5.2",
-    "oxfmt": "^0.58.0",
+    "oxfmt": "^0.72.0",
     "oxlint": "^1.73.0",
     "tsdown": "^0.22.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
