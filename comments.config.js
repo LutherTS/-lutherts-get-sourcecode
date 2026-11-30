@@ -54,7 +54,9 @@ const variations = /** @type {const} */ ({
 
 import { resolvedPublicData as getSourceCodeCommentVariablesData } from "./comments.config.public.mjs";
 
-import { commentVariablesData as errorHandlingCommentVariablesData } from "@lutherts/error-handling";
+// import { commentVariablesData as errorHandlingCommentVariablesData } from "@lutherts/error-handling";
+import errorHandlingCommentVariablesData from "@lutherts/error-handling/comments.config.public.json" with { type: "json" };
+
 // import errorHandlingCommentVariablesDataIntl from "./comment-variables/miscellaneous/librairies/error-handling-0.2.16.intl.json" with { type: "json" };
 
 const libraries = {
@@ -63,6 +65,7 @@ const libraries = {
 
   [errorHandlingCommentVariablesData.libraryKey]:
     errorHandlingCommentVariablesData.libraryVariations.EN,
+
   // errorHandlingCommentVariablesDataIntl.FR,
 }; // can be omitted
 
