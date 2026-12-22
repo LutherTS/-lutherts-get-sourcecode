@@ -62,7 +62,7 @@ const libraryVariables = {
 
   [errorHandlingCommentVariablesData.libraryKey]:
     errorHandlingCommentVariablesData.libraryVariations,
-}; // can be omitted
+}; // can be omitted, mutually exclusive with otherVariations
 
 /* otherVariations */
 
@@ -72,15 +72,7 @@ const otherVariations = {
     [FR]: ["fr"],
   },
   variant: FR,
-};
-
-/* sharedVariables */ // will be removed and handled via `libraryVariables`
-
-const sharedVariables = {
-  [errorHandlingCommentVariablesData.libraryKey]:
-    errorHandlingCommentVariablesData.libraryVariations,
-  // errorHandlingCommentVariablesDataIntl,
-}; // can be omitted
+}; // can be omitted, mutually exclusive with libraryVariables
 
 /* templateFunctions */
 
@@ -101,7 +93,6 @@ const config = {
   variations,
   libraryVariables,
   otherVariations,
-  sharedVariables,
   templateFunctions,
   runtimeVariables,
 };
