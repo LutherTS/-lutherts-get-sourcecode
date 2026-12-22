@@ -50,26 +50,31 @@ const variations = /** @type {const} */ ({
   }, // can be omitted
 });
 
-/* libraries */
+/* libraryVariables */
 
 import { resolvedPublicData as getSourceCodeCommentVariablesData } from "./comments.config.public.mjs";
 
-// import { commentVariablesData as errorHandlingCommentVariablesData } from "@lutherts/error-handling";
 import errorHandlingCommentVariablesData from "@lutherts/error-handling/comments.config.public.json" with { type: "json" };
 
-// import errorHandlingCommentVariablesDataIntl from "./comment-variables/miscellaneous/librairies/error-handling-0.2.16.intl.json" with { type: "json" };
-
-const libraries = {
+const libraryVariables = {
   [getSourceCodeCommentVariablesData.libraryKey]:
-    getSourceCodeCommentVariablesData.libraryVariations.FR,
+    getSourceCodeCommentVariablesData.libraryVariations,
 
   [errorHandlingCommentVariablesData.libraryKey]:
-    errorHandlingCommentVariablesData.libraryVariations.EN,
-
-  // errorHandlingCommentVariablesDataIntl.FR,
+    errorHandlingCommentVariablesData.libraryVariations,
 }; // can be omitted
 
-/* sharedVariables */
+/* otherVariations */
+
+const otherVariations = {
+  variants: {
+    [EN]: ["en"],
+    [FR]: ["fr"],
+  },
+  variant: FR,
+};
+
+/* sharedVariables */ // will be removed and handled via `libraryVariables`
 
 const sharedVariables = {
   [errorHandlingCommentVariablesData.libraryKey]:
@@ -94,7 +99,8 @@ const config = {
   lintConfigImports,
   composedVariablesExclusives,
   variations,
-  libraries,
+  libraryVariables,
+  otherVariations,
   sharedVariables,
   templateFunctions,
   runtimeVariables,
